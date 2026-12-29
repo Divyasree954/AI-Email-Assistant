@@ -1,29 +1,46 @@
-# Ambiente e variáveis
+# Environment variables and API keys
 .env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
 Ragvenv/
+
+# Python cache
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 .Python
-env/
-venv/
-ENV/
 
-# Logs e cache
-*.log
-.cache
-logs/
+# Node.js dependencies
 node_modules/
 npm-debug.log*
 
-# Arquivos específicos do projeto
+# Logs and cache
+*.log
+.cache/
+logs/
+
+# Large binary files
+*.dll
+
+# Project-generated files
 faiss_index/
 output/
-.DS_Store
-.pm2
+
+# Process management
+.pm2/
 dump.pm2
 
-# Outros
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
 .vscode/
 .idea/
